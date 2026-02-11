@@ -26,6 +26,7 @@
 .container-fluid {
   display: flex;
   justify-content: space-between;
+  gap: 60rem;
   align-items: center;
 }
   .navbar-brand {
