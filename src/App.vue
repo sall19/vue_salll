@@ -1,7 +1,7 @@
 <script setup>
 import Navbar from "./components/navbar.vue";
 import HelloWorld from "./components/HelloWorld.vue";
-import Student from "./components/student.vue";
+// import Student from "./components/student.vue";
 </script>
 
 <template>

@@ -11,10 +11,10 @@
           <router-link class="nav-link active" to="/" exact>Home</router-link>
         </li>
         <li class="nav-item">
-          <router-link class="nav-link" to="/student">Page</router-link>
+          <router-link class="nav-link" to="/about">About</router-link>
         </li>
         <li class="nav-item">
-          <router-link class="nav-link" to="/about">About</router-link>
+          <router-link class="nav-link" to="/student">Page</router-link>
         </li>
       </ul>
     </div>
